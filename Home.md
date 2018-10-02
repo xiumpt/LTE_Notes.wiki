@@ -1,1 +1,1 @@
-Welcome to the LTE_Note wiki!
+Welcome to the LTE_Notes wiki!
