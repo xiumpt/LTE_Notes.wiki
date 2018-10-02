@@ -1,6 +1,6 @@
 ## Architecture
-### Idle, Connected, and Procedures
-- Idle
+### IDLE, Connected, and Procedures
+- IDLE
 
 - CONNECTED
 
