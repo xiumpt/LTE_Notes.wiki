@@ -6,7 +6,7 @@
 
 - Proecedures
 
-
+<br>
 
 
 
@@ -20,7 +20,7 @@ using **DCCH** logical channel
  using **DCCH** logical channel
   - lower-priority than SRB1
   - configured by E-UTRAN after security activation
-
+<br>
 
 ## Services
 - RRC provided to **upper layers**
@@ -31,6 +31,7 @@ using **DCCH** logical channel
 - Services from **lower layers**
   - PDCP: integrity protection and ciphering
   - RLC: reliable and in-sequence transfer of information, without introducing duplicates and with support for segmentation and concatenation.
+<br>
 
 ## Functions
 - ### Broadcast of system information
@@ -58,6 +59,7 @@ using **DCCH** logical channel
     - e.g. intra/inter-frequency, and inter-RAT measurements
   - Setup and release of measurement gaps
   - Measurement reporting
+<br>
 
 - ### Transfer of NAS and non-3GPP dedicated information
 
