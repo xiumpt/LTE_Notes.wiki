@@ -25,7 +25,7 @@ using **DCCH** logical channel
 ## Services
 - RRC provided to **upper layers**
   - Broadcast of common control information
-  - Notification of UEs in RRC_IDLE, e.g. ETWS, CMAS
+  - Notification of UEs in RRC_IDLE, e.g. PWS(ETWS, CMAS)
   - Transfer of dedicated control information, i.e. specific UE
 
 - Services from **lower layers**
